@@ -18,7 +18,7 @@ You can configure the token value in Program.cs.
 1. Clone the repository
 2. Open the project in Visual Studio or VS Code
 3. Run the API by typing in the terminal "dotnet run"
-4. Access Swagger UI at : https://localhost:{port}/swagger
+4. Access Swagger UI at : https://localhost:8080/swagger
 
 ### Notes
 This project uses a static token for simplicity. For production, consider implementing JWT authentication.
